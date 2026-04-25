@@ -1,0 +1,13 @@
+.DS_Store
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+
+backend/.env
+backend/.venv/
+backend/data/*.db
+backend/vector_store/faiss.index
+backend/vector_store/metadata.json

@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "local-ai-chatbot-platform"
+version = "1.0.0"
+description = "Local-first AI chatbot platform built with FastAPI, Ollama, FAISS, and SQLite memory."
+authors = ["Max <max@example.com>"]
+readme = "../README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "0.115.12"
+uvicorn = { version = "0.34.2", extras = ["standard"] }
+httpx = "0.28.1"
+faiss-cpu = "1.11.0"
+numpy = "2.2.5"
+pydantic = "2.11.4"
+pydantic-settings = "2.9.1"
+python-multipart = "0.0.20"
+
+[tool.poetry.scripts]
+start = "app.cli:start"
+
+[build-system]
+requires = ["poetry-core>=1.9.0"]
+build-backend = "poetry.core.masonry.api"
